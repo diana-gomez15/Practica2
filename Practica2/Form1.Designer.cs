@@ -38,6 +38,12 @@
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.ofdInformacion = new System.Windows.Forms.OpenFileDialog();
             this.dgvInfo = new System.Windows.Forms.DataGridView();
+            this.Empleado = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Nombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Apellido = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.RegHrs = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.OtHrs = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.DHrs = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -51,12 +57,6 @@
             this.RegHrsCalculadas = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.OTHrsCalculadas = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.DHrsCalculadas = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Empleado = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Nombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Apellido = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.RegHrs = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.OtHrs = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.DHrs = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Menu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvInfo)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvCalculos)).BeginInit();
@@ -139,6 +139,48 @@
             this.dgvInfo.RowTemplate.Height = 24;
             this.dgvInfo.Size = new System.Drawing.Size(1087, 150);
             this.dgvInfo.TabIndex = 2;
+            // 
+            // Empleado
+            // 
+            this.Empleado.HeaderText = "No.Empleado";
+            this.Empleado.MinimumWidth = 6;
+            this.Empleado.Name = "Empleado";
+            this.Empleado.Width = 125;
+            // 
+            // Nombre
+            // 
+            this.Nombre.HeaderText = "Nombre";
+            this.Nombre.MinimumWidth = 6;
+            this.Nombre.Name = "Nombre";
+            this.Nombre.Width = 125;
+            // 
+            // Apellido
+            // 
+            this.Apellido.HeaderText = "Apellido";
+            this.Apellido.MinimumWidth = 6;
+            this.Apellido.Name = "Apellido";
+            this.Apellido.Width = 125;
+            // 
+            // RegHrs
+            // 
+            this.RegHrs.HeaderText = "Reg Hrs";
+            this.RegHrs.MinimumWidth = 6;
+            this.RegHrs.Name = "RegHrs";
+            this.RegHrs.Width = 125;
+            // 
+            // OtHrs
+            // 
+            this.OtHrs.HeaderText = "Ot Horas";
+            this.OtHrs.MinimumWidth = 6;
+            this.OtHrs.Name = "OtHrs";
+            this.OtHrs.Width = 125;
+            // 
+            // DHrs
+            // 
+            this.DHrs.HeaderText = "D Horas";
+            this.DHrs.MinimumWidth = 6;
+            this.DHrs.Name = "DHrs";
+            this.DHrs.Width = 125;
             // 
             // label1
             // 
@@ -264,48 +306,6 @@
             this.DHrsCalculadas.MinimumWidth = 6;
             this.DHrsCalculadas.Name = "DHrsCalculadas";
             this.DHrsCalculadas.Width = 125;
-            // 
-            // Empleado
-            // 
-            this.Empleado.HeaderText = "No.Empleado";
-            this.Empleado.MinimumWidth = 6;
-            this.Empleado.Name = "Empleado";
-            this.Empleado.Width = 125;
-            // 
-            // Nombre
-            // 
-            this.Nombre.HeaderText = "Nombre";
-            this.Nombre.MinimumWidth = 6;
-            this.Nombre.Name = "Nombre";
-            this.Nombre.Width = 125;
-            // 
-            // Apellido
-            // 
-            this.Apellido.HeaderText = "Apellido";
-            this.Apellido.MinimumWidth = 6;
-            this.Apellido.Name = "Apellido";
-            this.Apellido.Width = 125;
-            // 
-            // RegHrs
-            // 
-            this.RegHrs.HeaderText = "Reg Hrs";
-            this.RegHrs.MinimumWidth = 6;
-            this.RegHrs.Name = "RegHrs";
-            this.RegHrs.Width = 125;
-            // 
-            // OtHrs
-            // 
-            this.OtHrs.HeaderText = "Ot Horas";
-            this.OtHrs.MinimumWidth = 6;
-            this.OtHrs.Name = "OtHrs";
-            this.OtHrs.Width = 125;
-            // 
-            // DHrs
-            // 
-            this.DHrs.HeaderText = "D Horas";
-            this.DHrs.MinimumWidth = 6;
-            this.DHrs.Name = "DHrs";
-            this.DHrs.Width = 125;
             // 
             // CalcularNomina
             // 
