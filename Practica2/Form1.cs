@@ -22,14 +22,7 @@ namespace Practica2
             InitializeComponent();
             columnas = new List<String>
             {
-                "Emp",
-                "Nombre",
-                "Apellido",
-                "Rg. Hrs",
-                "OT. Hrs.",
-                "D Hrs.",
-                 
-
+                "Emp","Nombre","Apellido","Rg. Hrs","OT. Hrs.","D Hrs.",
             };
         }
 
@@ -108,7 +101,6 @@ namespace Practica2
                 }
             }
 
-            // Mostrar los datos originales
             dgvInfo.Rows.Add(dt.Rows.Count);
 
             for (int i = 0; i < dt.Rows.Count; i++)
